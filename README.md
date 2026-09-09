@@ -1,6 +1,7 @@
-Wolffyd Design
+Wolffyd Official
 项目介绍
-Wolffyd Design 是自研、基于 Ant Design 深度二次封装的企业级中后台 React 组件库，专为业务管理平台打造。
+Wolffyd Official 是自研、基于 Ant Design 深度二次封装的企业级中后台 React 项目，专为业务管理业务打造、其中包括：代金券、合同、成本核销、风险管控等业务。
+项目具有封装独立的页面权限管理、按钮权限管理、网络请求、label组件。
 原生 Ant Design 提供成熟基础 UI 能力，但在实际 B 端项目中，表单联动、分页表格、弹窗表单、权限按钮、文件上传、字典回显等场景存在大量重复模板代码，且多项目视觉、交互标准难以统一。Wolffyd Design 以此为核心痛点进行分层封装：
 完全兼容原生 Ant Design
 所有封装组件透传 antd 原生 Props、事件、样式属性，不丢失官方全部能力，原有 antd 代码可无缝迁移，无需重构。
@@ -14,3 +15,23 @@ Wolffyd Design 是自研、基于 Ant Design 深度二次封装的企业级中�
 配套统一工具函数、类型定义、全局配置项，支持全局统一设置分页大小、弹窗宽度、请求拦截、权限校验逻辑。
 适用场景
 各类后台管理系统、数据中台、运营平台、内部业务工具；支持 React18 + TS 完整类型提示。
+
+
+## Frontend (Vite + React) 初始化
+
+已添加一个最小的前端骨架，包含：
+
+- Vite + React 项目配置（[package.json](package.json)）
+- dev server、build、preview 和 test 脚本
+- MSW（Mock Service Worker）预置，mock 在 `src/mocks/`
+- 基本路由和示例页面在 `src/pages/`
+
+快速运行：
+
+```bash
+npm install
+npm run dev
+```
+
+接口示例：访问 `/api/user` 会返回一个 mock 的用户对象。
+
